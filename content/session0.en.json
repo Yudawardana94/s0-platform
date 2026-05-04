@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "locale": "en",
+    "gameTitle": "The Barber of silverymoon",
+    "gameSystem": "Dungeons & Dragons 5e",
+    "dmName": "Samsaak",
+    "date": "Saturday, 9 Mei 2025",
+    "time": "02.00 PM WIB",
+    "heroImageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuB7x7aY0Q-SmijR3cy45H-r6Id6oj1CSwgzkcwN6K5YXeVfgI0QhFTEz_q3fx1Z3OL08NGTSlYXUQExqt4Z5uyY8M52uuVfVtM2SyzLfCTWsZbBW1AUHlMEmmt9OWXbctBIDpBrc7hVrTJDKqukkvp2QHvAgt4S8OJdUnPDdz-09GKh9uezn35ALZefiVqGM2AGYFoZirrUCGyZWtpAzgxYZYqECX92AZoPcfyIDYI25lAFitJC6BSVwYjTqRpo_errzNvUFfkAHQyX",
+    "title": "Session 0",
+    "description": "Align on the campaign foundations before the adventure begins."
+  },
+  "slides": [
+    {
+      "id": "opening",
+      "tag": "Opening",
+      "title": "Campaign Direction",
+      "body": [
+        "The Frozen North is a survival fantasy campaign about long-distance travel, brutal weather, and choices with lasting consequences.",
+        "This Session 0 is here to align expectations before play starts."
+      ]
+    },
+    {
+      "id": "tone",
+      "tag": "Tone",
+      "title": "What We Want It to Feel Like",
+      "body": [
+        "The core story is serious and melancholy, but it still leaves room for party humor and small moments of triumph.",
+        "Player characters should have a strong reason to keep moving together even when the situation turns harsh."
+      ],
+      "extra": {
+        "type": "tags",
+        "items": ["Survival", "Travel", "Moral choices", "Cold atmosphere"]
+      }
+    },
+    {
+      "id": "table-expectations",
+      "tag": "Table Contract",
+      "title": "How We Play Together",
+      "body": [
+        "We keep the session moving by showing up on time, protecting each other's spotlight, and raising concerns directly but respectfully."
+      ],
+      "extra": {
+        "type": "checklist",
+        "items": [
+          "Arrive ready before the session starts",
+          "Respect other players' spotlight",
+          "Raise concerns with the DM early",
+          "Keep character conflict separate from player conflict"
+        ]
+      }
+    },
+    {
+      "id": "boundaries",
+      "tag": "Safety",
+      "title": "Content Boundaries",
+      "body": [
+        "We want the campaign to stay intense without pushing players into material that feels unsafe or draining.",
+        "If something needs to be avoided or faded out, that call is valid without a long debate."
+      ],
+      "extra": {
+        "type": "twocol",
+        "cols": [
+          {
+            "label": "Lines",
+            "items": ["Violence toward children", "Explicit sexual content"]
+          },
+          {
+            "label": "Veils",
+            "items": [
+              "Detailed interrogation scenes",
+              "Overly graphic body horror"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "characters",
+      "tag": "Characters",
+      "title": "Character Creation",
+      "body": [
+        "Characters should be built to survive a cold expedition, not just to excel in one encounter type.",
+        "Party relationships should have at least one point of connection before session one."
+      ],
+      "extra": {
+        "type": "tags",
+        "items": [
+          "Level 1 start",
+          "Point buy",
+          "Official material",
+          "Shared party hooks"
+        ]
+      }
+    },
+    {
+      "id": "logistics",
+      "tag": "Logistics",
+      "title": "Play Rhythm",
+      "body": [
+        "We are aiming for weekly sessions that run about three to four hours.",
+        "If someone cannot make it, share that early so the DM can adjust pacing and scenes."
+      ],
+      "extra": {
+        "type": "checklist",
+        "items": [
+          "Primary slot: Saturday evening",
+          "Target duration: 3-4 hours",
+          "Voice + shared screen during presentation",
+          "Absence notice at least one day early"
+        ]
+      }
+    },
+    {
+      "id": "party-dynamics",
+      "tag": "Party Dynamics",
+      "title": "Conflict Between Characters",
+      "body": [
+        "Differences in goals can show up in roleplay, but major decisions still need to protect the party staying together.",
+        "No PvP happens without explicit consent from everyone involved."
+      ],
+      "extra": {
+        "type": "twocol",
+        "cols": [
+          {
+            "label": "Allowed",
+            "items": ["In-character disagreements", "Small dramatic secrets"]
+          },
+          {
+            "label": "Not Allowed",
+            "items": [
+              "Stealing from the party",
+              "Attacking another PC without consent"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "close",
+      "tag": "Close",
+      "title": "After Session 0",
+      "body": [
+        "After this presentation, the DM can finalize the opening setup and players can refine backstories around the shared agreements.",
+        "If everything looks good, the next session starts directly with the opening scene."
+      ]
+    }
+  ]
+}

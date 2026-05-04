@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "locale": "id",
+    "gameTitle": "The Barber of silverymoon",
+    "gameSystem": "Dungeons & Dragons 5e",
+    "dmName": "Samsaak",
+    "date": "Sabtu, 9 Mei 2025",
+    "time": "14.00 WIB",
+    "heroImageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuB7x7aY0Q-SmijR3cy45H-r6Id6oj1CSwgzkcwN6K5YXeVfgI0QhFTEz_q3fx1Z3OL08NGTSlYXUQExqt4Z5uyY8M52uuVfVtM2SyzLfCTWsZbBW1AUHlMEmmt9OWXbctBIDpBrc7hVrTJDKqukkvp2QHvAgt4S8OJdUnPDdz-09GKh9uezn35ALZefiVqGM2AGYFoZirrUCGyZWtpAzgxYZYqECX92AZoPcfyIDYI25lAFitJC6BSVwYjTqRpo_errzNvUFfkAHQyX",
+    "title": "Session 0",
+    "description": "Mari buat kesepakatan sebelum petualangan dimulai."
+  },
+  "slides": [
+    {
+      "id": "opening",
+      "tag": "Pembuka",
+      "title": "Arah Kampanye",
+      "body": [
+        "The Frozen North adalah kampanye survival fantasy tentang perjalanan jauh, tekanan cuaca, dan keputusan yang punya konsekuensi jangka panjang.",
+        "Session 0 ini dipakai untuk menyamakan ekspektasi sebelum kita mulai main."
+      ]
+    },
+    {
+      "id": "tone",
+      "tag": "Nada",
+      "title": "Nuansa yang Kita Cari",
+      "body": [
+        "Cerita utamanya serius dan melankolis, tetapi tetap memberi ruang untuk humor antar karakter dan momen kemenangan kecil.",
+        "Tokoh pemain sebaiknya punya alasan kuat untuk tetap bergerak bersama meski situasinya berat."
+      ],
+      "extra": {
+        "type": "tags",
+        "items": ["Survival", "Travel", "Moral choices", "Cold atmosphere"]
+      }
+    },
+    {
+      "id": "table-expectations",
+      "tag": "Kesepakatan Meja",
+      "title": "Cara Kita Main",
+      "body": [
+        "Kita jaga tempo sesi dengan datang tepat waktu, menjaga fokus saat spotlight karakter lain, dan menyampaikan keberatan secara langsung namun tetap sopan."
+      ],
+      "extra": {
+        "type": "checklist",
+        "items": [
+          "Datang siap main sebelum sesi dimulai",
+          "Hormati spotlight pemain lain",
+          "Sampaikan concern ke DM secepatnya",
+          "Pisahkan konflik karakter dari konflik pemain"
+        ]
+      }
+    },
+    {
+      "id": "boundaries",
+      "tag": "Safety",
+      "title": "Batasan Konten",
+      "body": [
+        "Kita akan menjaga kampanye tetap intens tanpa mendorong pemain ke area yang membuat tidak nyaman.",
+        "Kalau ada konten yang perlu dihindari atau dipotong, kita anggap itu valid tanpa perlu debat panjang."
+      ],
+      "extra": {
+        "type": "twocol",
+        "cols": [
+          {
+            "label": "Lines",
+            "items": ["Kekerasan pada anak", "Konten seksual eksplisit"]
+          },
+          {
+            "label": "Veils",
+            "items": ["Interogasi detail", "Body horror yang terlalu grafis"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "characters",
+      "tag": "Karakter",
+      "title": "Pembuatan Karakter",
+      "body": [
+        "Karakter sebaiknya dibangun untuk bertahan hidup dalam ekspedisi dingin, bukan hanya untuk menang di satu jenis encounter.",
+        "Hubungan antar karakter sebaiknya sudah punya titik kait sebelum sesi pertama."
+      ],
+      "extra": {
+        "type": "tags",
+        "items": [
+          "Level 1 start",
+          "Point buy",
+          "Official material",
+          "Shared party hooks"
+        ]
+      }
+    },
+    {
+      "id": "logistics",
+      "tag": "Logistik",
+      "title": "Ritme Bermain",
+      "body": [
+        "Kita targetkan sesi mingguan dengan durasi sekitar tiga sampai empat jam.",
+        "Kalau ada yang berhalangan, kabari seawal mungkin supaya DM bisa menyesuaikan adegan dan pacing."
+      ],
+      "extra": {
+        "type": "checklist",
+        "items": [
+          "Jadwal utama: Sabtu malam",
+          "Durasi target: 3-4 jam",
+          "Voice + shared screen selama presentasi",
+          "Konfirmasi absen minimal H-1"
+        ]
+      }
+    },
+    {
+      "id": "party-dynamics",
+      "tag": "Dinamika Grup",
+      "title": "Konflik Antar Karakter",
+      "body": [
+        "Perbedaan tujuan antarkarakter boleh muncul sebagai bahan roleplay, tetapi keputusan besar tetap harus menjaga kebersamaan party.",
+        "Tidak ada PvP tanpa persetujuan jelas dari semua pihak."
+      ],
+      "extra": {
+        "type": "twocol",
+        "cols": [
+          {
+            "label": "Boleh",
+            "items": ["Debat in-character", "Rahasia kecil yang dramatis"]
+          },
+          {
+            "label": "Tidak Boleh",
+            "items": ["Mencuri dari party", "Menyerang PC lain tanpa consent"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "close",
+      "tag": "Penutup",
+      "title": "Setelah Session 0",
+      "body": [
+        "Setelah presentasi ini, DM akan finalisasi detail pembuka dan pemain bisa menyempurnakan backstory berdasarkan kesepakatan yang sudah dibuat.",
+        "Kalau semua sudah oke, sesi berikutnya langsung masuk ke adegan pembuka kampanye."
+      ]
+    }
+  ]
+}

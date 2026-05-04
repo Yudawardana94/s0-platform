@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Session 0 icon">
+  <rect width="64" height="64" fill="#0c0c0c" rx="8" />
+  <path d="M18 16h28v4H18zm0 28h28v4H18zm6-20h16v16H24z" fill="#a855f7" />
+  <text x="32" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#f0f0f0">0</text>
+</svg>
